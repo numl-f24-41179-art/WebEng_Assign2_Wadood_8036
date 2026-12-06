@@ -33,7 +33,7 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-            - name: Create database table
+      - name: Create database table
         run: node setup-db.js
         env:
           DB_HOST: localhost
